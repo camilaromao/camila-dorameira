@@ -196,16 +196,14 @@ button {
 
 .titulo-chamativo h2 {
     font-size: 2rem;
-    color: #ca9df3;
+    color: #7892e7;
     font-weight: 800;
-    letter-spacing: -0.5px;
-    text-shadow: 0 2px 10px rgba(125, 92, 156, 0.15);
 }
 
 .titulo-chamativo p {
-    color: #dadde2;
     font-size: 1rem;
     margin-top: 5px;
+     color: #bfc5db;
 }
 
 /* ==================== TAGS DOS PAÍSES ==================== */
@@ -231,6 +229,15 @@ button {
 }
 
 /* ==================== GRADE DE CARDS ==================== */
+
+.doramaflix-titulo {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2em;
+    color: rgb(109, 160, 226);
+}
 
 .grid-doramaflix {
     display: grid;
@@ -377,7 +384,8 @@ button {
     display: flex;
     align-items: center;
     flex-direction: column;
-    padding: 2em;
+    padding: 1em;
+    margin-bottom: 3em;
 }
 
 .secao-achadinhos h2 {
@@ -435,7 +443,7 @@ footer {
     }
 
     .redes-sociais img {
-        width: 24px;
+        width: 40px;
     }
 
     .conteudo-banner {
@@ -455,6 +463,18 @@ footer {
         font-size: 0.75rem;
     }
 
+    .titulo-chamativo h2 {
+        color: #3c3ff1;
+    }
+
+     .titulo-chamativo p {
+        color: white;
+     }
+
+    .doramaflix-titulo {
+        color: #3c3ff1;
+    }
+
     .grid-doramaflix {
         grid-template-columns: 1fr;
         gap: 20px;
@@ -470,7 +490,14 @@ footer {
     }
 
     .secao-achadinhos {
-        margin-bottom: 2em;
+        text-align: center;
     }
-    
+
+     .secao-achadinhos h2 {
+        color: #2715cf;
+     }
+
+     .secao-achadinhos p {
+        color: #1c2035;
+     }
 }
